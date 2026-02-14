@@ -2,7 +2,7 @@ import React from 'react'
 
 const projects = [
   {
-    pic: "Shorts/Bit-Links.jpeg",
+    pic: "/Shorts/Bit-LInks.jpeg",
     title: "BitLinks – URL Shortener",
     desc: "Shorten URLs with dynamic routing and MongoDB storage.",
     tech: "Next.js, MongoDB, REST API",
