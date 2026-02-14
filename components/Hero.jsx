@@ -24,7 +24,7 @@ const Hero = () => {
         </a>
 
         <a
-          href="#projects"
+          href="/resume"
           className="bg-blue-600 px-6 py-2 rounded-lg font-semibold"
         >
            Resume
