@@ -15,7 +15,7 @@ const projects = [
     desc: "Creator support platform with Razorpay integration.",
     tech: "Next.js, NextAuth, Razorpay, MongoDB",
     github: "https://github.com/Yash-Shekh/GetMeAChai-Payment-Platform.git",
-    link: "https://get-me-a-chai-payment-platform.vercel.app/"
+    link: "https://get-me-a-chai-platform.vercel.app/"
   },
   {
     pic: "/Shorts/linktree.jpeg",
@@ -23,7 +23,7 @@ const projects = [
     desc: "Personal link hub with authentication and profile pages.",
     tech: "Next.js, MongoDB",
     github: "https://github.com/Yash-Shekh/Link-Tree.git",
-    link: "https://link-tree-vert-six.vercel.app/"
+    link: "https://link-tree-project.vercel.app/"
   }
 ];
 
