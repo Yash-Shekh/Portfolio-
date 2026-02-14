@@ -10,7 +10,7 @@ const Contact = () => {
                 Reach out through any platform below.
             </p>
             
-            <div className="space-y-3 w-full max-w-md mx-auto ml-140 mb-12 flex flex-col items-start">
+            <div className="space-y-3 w-full max-w-md mx-auto ml-10 md:ml-140 mb-12 flex flex-col items-start">
                 {/* Name */}
                 <div className="flex items-center space-x-3">
                     <span className="text-gray-600 font-medium">👤</span>
@@ -47,10 +47,10 @@ const Contact = () => {
             </div>
 
 
-            <div className="flex justify-center gap-6 flex-wrap">
+            <div className="flex md:flex-row flex-col justify-center gap-6 flex-wrap">
                 <a
                     href="mailto:yashshekh71@gmail.com"
-                    className="px-6 py-2 bg-blue-600 rounded-lg"
+                    className="md:px-6 py-2 bg-blue-600 rounded-lg"
                 >
                     Email
                 </a>
@@ -58,7 +58,7 @@ const Contact = () => {
                 <a
                     href="https://github.com/Yash-Shekh"
                     target="_blank"
-                    className="px-6 py-2 bg-slate-800 border border-slate-700 rounded-lg"
+                    className="md:px-6 py-2 bg-slate-800 border border-slate-700 rounded-lg"
                 >
                     GitHub
                 </a>
@@ -66,7 +66,7 @@ const Contact = () => {
                 <a
                     href="https://linkedin.com"
                     target="_blank"
-                    className="px-6 py-2 bg-slate-800 border border-slate-700 rounded-lg"
+                    className="md:px-6 py-2 bg-slate-800 border border-slate-700 rounded-lg"
                 >
                     LinkedIn
                 </a>

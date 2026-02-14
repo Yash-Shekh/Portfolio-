@@ -19,7 +19,7 @@ const About = () => {
             </h2>
 
             <div className="max-w-4xl mx-auto text-center mb-12">
-                <p className="text-gray-300 text-lg leading-relaxed">
+                <p className="text-gray-300 md:text-lg leading-relaxed">
                     I am a full-stack developer focused on building real-world web
                     applications with modern technologies. I enjoy solving backend
                     problems, building APIs, and creating scalable systems while

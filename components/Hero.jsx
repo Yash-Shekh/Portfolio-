@@ -1,7 +1,7 @@
 const Hero = () => {
   return (
     <section className="flex flex-col items-center justify-center text-center h-[80vh] px-6">
-      <h1 className="text-5xl font-bold text-blue-400 mb-4">
+      <h1 className="md:text-5xl text-3xl font-bold text-blue-400 mb-4">
         Hello, I'm Yash Shekh
       </h1>
 
@@ -15,7 +15,7 @@ const Hero = () => {
         full stack technologies.
       </p>
 
-      <div className="flex gap-4">
+      <div className="flex md:flex-row flex-col gap-4">
         <a
           href="#projects"
           className="bg-blue-600 px-6 py-2 rounded-lg font-semibold"
